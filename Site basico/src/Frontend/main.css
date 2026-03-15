@@ -1,0 +1,62 @@
+/* definindo estilos a bod, ul, li, .list e msg.*/
+
+body {
+    font-family: monospace;
+}
+ul {
+    font-family: helvetica;
+}
+li {
+    list-style: circle;
+}
+.list {
+    list-style: square;
+}
+
+/* root serve como uma "base" de cores ao site*/
+:root {
+    --grenn: #00ff00;
+    --white: #ffffff;
+    --black: #000000;
+}
+
+.light-theme {
+    --bg: var(--grenn);
+    --FontColor: var(--black);
+    --btnBg: var(--black);
+    --btnFontColor: var(--white);
+}
+.dark-theme {
+    --bg: var(--black);
+    --FontColor: var(--grenn);
+    --btnBg: var(--white);
+    --btnFontColor: var(--black);
+}
+
+/*O seletor "*" é universal, e se aplica a todos
+ os elementos da pagina (criando um padrão para pagina),
+ (exceto quanto algum seletor de elemento mais especifico 
+ o substitui.) */
+
+* {
+    color: var(--FontColor);
+    font-family: helvetica;
+}
+body {
+    background: var(--bg);
+}
+
+/* definindo as cores dos temas claro e escuro*/
+
+.btn {
+    position: absolute;
+    top: 20px;
+    left: 250px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    color: var(--btnFontColor);
+    background-color: var(--btnBg);
+}
+.btn:focus { outline-style: none; }
